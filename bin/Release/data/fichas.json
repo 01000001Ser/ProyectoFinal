@@ -1,0 +1,176 @@
+[
+  {
+    "DniPaciente": "45321789",
+    "HistorialConsultas": [
+      "2025-03-14 09:00 - Control de rutina, paciente en buen estado general.",
+      "2025-06-02 10:15 - Dolor abdominal leve, se solicita ecografía."
+    ],
+    "Diagnosticos": [
+      "Gastritis leve",
+      "Ansiedad por estrés laboral"
+    ],
+    "Prescripciones": [
+      "Omeprazol 20mg cada 12h durante 14 días",
+      "Dieta liviana y evitar café/alcohol"
+    ],
+    "Observaciones": "Se recomienda control en 3 meses y reducción del consumo de café."
+  },
+  {
+    "DniPaciente": "40876321",
+    "HistorialConsultas": [
+      "2025-04-22 11:30 - Palpitaciones frecuentes, se solicita ECG y análisis.",
+      "2025-05-05 09:45 - Revisión post estudio, se confirma taquicardia leve."
+    ],
+    "Diagnosticos": [
+      "Taquicardia sinusal leve"
+    ],
+    "Prescripciones": [
+      "Propranolol 10mg cada 12h",
+      "Reducir consumo de cafeína"
+    ],
+    "Observaciones": "Paciente con buena evolución, control cardiológico mensual."
+  },
+  {
+    "DniPaciente": "41258976",
+    "HistorialConsultas": [
+      "2025-01-19 15:00 - Consulta por acné moderado en rostro.",
+      "2025-03-01 16:20 - Mejoría visible, continuar tratamiento."
+    ],
+    "Diagnosticos": [
+      "Acné vulgar moderado"
+    ],
+    "Prescripciones": [
+      "Crema con ácido salicílico 2% cada noche",
+      "Higiene facial dos veces al día"
+    ],
+    "Observaciones": "Se indica evitar exposición solar prolongada sin protector."
+  },
+  {
+    "DniPaciente": "39785412",
+    "HistorialConsultas": [
+      "2025-02-11 09:00 - Dolor lumbar agudo tras actividad física.",
+      "2025-03-01 09:45 - Se indica kinesiología y control."
+    ],
+    "Diagnosticos": [
+      "Lumbalgia mecánica"
+    ],
+    "Prescripciones": [
+      "Ibuprofeno 600mg cada 8h por 5 días",
+      "Sesiones de fisioterapia 3 veces por semana"
+    ],
+    "Observaciones": "Reevaluar fuerza lumbar y flexibilidad en 30 días."
+  },
+  {
+    "DniPaciente": "42136587",
+    "HistorialConsultas": [
+      "2025-05-10 14:30 - Fiebre y dolor de garganta, se realiza test rápido.",
+      "2025-05-11 10:00 - Positivo para faringoamigdalitis bacteriana."
+    ],
+    "Diagnosticos": [
+      "Faringoamigdalitis bacteriana"
+    ],
+    "Prescripciones": [
+      "Amoxicilina 875mg cada 12h por 7 días",
+      "Reposo domiciliario y líquidos abundantes"
+    ],
+    "Observaciones": "Control clínico en 10 días. Informar si persiste fiebre."
+  },
+  {
+    "DniPaciente": "43587965",
+    "HistorialConsultas": [
+      "2025-01-03 10:00 - Dolor de cabeza recurrente.",
+      "2025-01-15 09:30 - Mejora parcial, ajustar medicación."
+    ],
+    "Diagnosticos": [
+      "Cefalea tensional"
+    ],
+    "Prescripciones": [
+      "Paracetamol 500mg según necesidad (máx. 3 por día)",
+      "Ejercicios de relajación diaria"
+    ],
+    "Observaciones": "Evaluar origen cervical si persiste dolor."
+  },
+  {
+    "DniPaciente": "40123876",
+    "HistorialConsultas": [
+      "2025-03-18 08:45 - Control general de salud, presión dentro de rango normal."
+    ],
+    "Diagnosticos": [
+      "Sin hallazgos relevantes"
+    ],
+    "Prescripciones": [
+      "Mantener rutina de ejercicios semanales"
+    ],
+    "Observaciones": "Próximo control anual recomendado."
+  },
+  {
+    "DniPaciente": "43015678",
+    "HistorialConsultas": [
+      "2025-04-07 12:30 - Dolor en rodilla izquierda post entrenamiento.",
+      "2025-04-15 12:00 - Diagnóstico confirmado por resonancia."
+    ],
+    "Diagnosticos": [
+      "Tendinitis rotuliana"
+    ],
+    "Prescripciones": [
+      "Kinesiología 2 veces por semana",
+      "Reposo deportivo 15 días"
+    ],
+    "Observaciones": "Control traumatológico en 2 semanas."
+  },
+  {
+    "DniPaciente": "43891234",
+    "HistorialConsultas": [
+      "2025-02-24 17:00 - Consulta dermatológica por manchas solares."
+    ],
+    "Diagnosticos": [
+      "Lentigos solares"
+    ],
+    "Prescripciones": [
+      "Crema despigmentante diaria",
+      "Uso obligatorio de protector solar FPS 50+"
+    ],
+    "Observaciones": "Revisión dermatológica cada 6 meses."
+  },
+  {
+    "DniPaciente": "42789543",
+    "HistorialConsultas": [
+      "2025-06-10 18:30 - Tos seca persistente y congestión nasal.",
+      "2025-06-20 09:00 - Mejoría significativa tras tratamiento."
+    ],
+    "Diagnosticos": [
+      "Rinitis alérgica estacional"
+    ],
+    "Prescripciones": [
+      "Loratadina 10mg cada 24h",
+      "Aerosol nasal con corticoide suave"
+    ],
+    "Observaciones": "Recomendado control en primavera. Evitar exposición al polvo."
+  },
+  {
+    "DniPaciente": "44188965",
+    "HistorialConsultas": [
+      "2025-10-17 20:10 - dolor de oido"
+    ],
+    "Diagnosticos": [
+      "Tapon de cera y posible infeccion"
+    ],
+    "Prescripciones": [
+      "Lavado de oido y antibiotico"
+    ],
+    "Observaciones": "tapon de cera"
+  },
+  {
+    "DniPaciente": "44188964",
+    "HistorialConsultas": [
+      "2025-10-17 18:50 - Dolor de cabeza"
+    ],
+    "Diagnosticos": [
+      "Dolor de oido que repercute en su cabeza"
+    ],
+    "Prescripciones": [
+      "Gotas para el oido y limpieza de cera"
+    ],
+    "Observaciones": "El paciente Sergio Homet llego con un presunto dolor de cabeza que se debe a una infeccion auditiva por la acumulacion excesiva de cera."
+  }
+]

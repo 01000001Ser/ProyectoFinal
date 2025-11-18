@@ -1,0 +1,23 @@
+G:\Mi unidad\Proyecto Final\bin\Release\Proyecto Final.exe.config
+G:\Mi unidad\Proyecto Final\bin\Release\Proyecto Final.exe
+G:\Mi unidad\Proyecto Final\bin\Release\Proyecto Final.pdb
+G:\Mi unidad\Proyecto Final\bin\Release\Newtonsoft.Json.dll
+G:\Mi unidad\Proyecto Final\bin\Release\Newtonsoft.Json.xml
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.csproj.AssemblyReference.cache
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Forms.FrmFichaMedica.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Forms.FrmMedicos.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Forms.FrmPacientes.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Forms.FrmSeleccionMedico.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Forms.FrmTurnos.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.MainForm.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto_Final.Properties.Resources.resources
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.csproj.GenerateResource.cache
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.csproj.CoreCompileInputs.cache
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto.334F53BF.Up2Date
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.exe
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.pdb
+G:\Mi unidad\Proyecto Final\bin\Release\Proyecto Final.exe.manifest
+G:\Mi unidad\Proyecto Final\bin\Release\Proyecto Final.application
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.exe.config
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.exe.manifest
+G:\Mi unidad\Proyecto Final\obj\Release\Proyecto Final.application

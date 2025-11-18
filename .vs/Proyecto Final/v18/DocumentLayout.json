@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|c:\\users\\sebastian\\desktop\\proyecto final\\forms\\frmfichamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|solutionrelative:forms\\frmfichamedica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|solutionrelative:primer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BCCE58E4-7EBB-4889-AF82-3E6B57D0C8FD}|Proyecto Final.csproj|solutionrelative:primer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmFichaMedica.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\Forms\\FrmFichaMedica.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmFichaMedica.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\Forms\\FrmFichaMedica.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Forms\\FrmFichaMedica.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:19:51.011Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "primer.cs",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs",
+              "RelativeDocumentMoniker": "primer.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs",
+              "RelativeToolTip": "primer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:07:16.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "primer.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs",
+              "RelativeDocumentMoniker": "primer.cs",
+              "ToolTip": "C:\\Users\\Sebastian\\Desktop\\Proyecto Final\\primer.cs [Dise\u00F1o]",
+              "RelativeToolTip": "primer.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:07:14.865Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

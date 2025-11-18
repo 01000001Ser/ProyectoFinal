@@ -1,0 +1,79 @@
+[
+  {
+    "DniPaciente": "45321789",
+    "MatriculaMedico": "MP67890",
+    "FechaHora": "2025-11-05T09:30:00",
+    "Motivo": "Control cardiológico",
+    "Estado": "Confirmado"
+  },
+  {
+    "DniPaciente": "40876321",
+    "MatriculaMedico": "MP67890",
+    "FechaHora": "2025-11-06T10:15:00",
+    "Motivo": "Chequeo post tratamiento",
+    "Estado": "Pendiente"
+  },
+  {
+    "DniPaciente": "41258976",
+    "MatriculaMedico": "MP24680",
+    "FechaHora": "2025-11-07T16:00:00",
+    "Motivo": "Seguimiento dermatológico",
+    "Estado": "Confirmado"
+  },
+  {
+    "DniPaciente": "39785412",
+    "MatriculaMedico": "MP13579",
+    "FechaHora": "2025-11-04T11:00:00",
+    "Motivo": "Dolor lumbar",
+    "Estado": "Atendido"
+  },
+  {
+    "DniPaciente": "42136587",
+    "MatriculaMedico": "MP12345",
+    "FechaHora": "2025-11-03T14:45:00",
+    "Motivo": "Fiebre y odinofagia",
+    "Estado": "Pendiente"
+  },
+  {
+    "DniPaciente": "43587965",
+    "MatriculaMedico": "MP98765",
+    "FechaHora": "2025-11-10T08:45:00",
+    "Motivo": "Cefalea recurrente",
+    "Estado": "Confirmado"
+  },
+  {
+    "DniPaciente": "40123876",
+    "MatriculaMedico": "MP98765",
+    "FechaHora": "2025-11-12T09:00:00",
+    "Motivo": "Control anual",
+    "Estado": "Pendiente"
+  },
+  {
+    "DniPaciente": "43015678",
+    "MatriculaMedico": "MP13579",
+    "FechaHora": "2025-11-13T12:30:00",
+    "Motivo": "Dolor de rodilla izquierda",
+    "Estado": "Pendiente"
+  },
+  {
+    "DniPaciente": "43891234",
+    "MatriculaMedico": "MP24680",
+    "FechaHora": "2025-11-14T15:30:00",
+    "Motivo": "Revisión manchas solares",
+    "Estado": "Pendiente"
+  },
+  {
+    "DniPaciente": "42789543",
+    "MatriculaMedico": "MP12345",
+    "FechaHora": "2025-11-17T18:15:00",
+    "Motivo": "Rinitis alérgica",
+    "Estado": "Cancelado"
+  },
+  {
+    "DniPaciente": "44188964",
+    "MatriculaMedico": "MP13579",
+    "FechaHora": "2025-11-01T09:00:00",
+    "Motivo": "Obra Social",
+    "Estado": "Confirmado"
+  }
+]

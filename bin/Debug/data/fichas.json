@@ -1,0 +1,15 @@
+[
+  {
+    "DniPaciente": "44477986",
+    "HistorialConsultas": [
+      "2025-11-18 11:33 - holis, ¿me baño?"
+    ],
+    "Diagnosticos": [
+      "no se baña"
+    ],
+    "Prescripciones": [
+      "agua"
+    ],
+    "Observaciones": "es un sucio"
+  }
+]

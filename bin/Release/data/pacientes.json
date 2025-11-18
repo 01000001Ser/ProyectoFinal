@@ -1,0 +1,119 @@
+[
+  {
+    "Dni": "12345678",
+    "Nombre": "Fabricio",
+    "Apellido": "San Roman",
+    "FechaNacimiento": "2025-10-15T00:00:00",
+    "Telefono": "3183424157",
+    "Email": "example@example.com",
+    "Direccion": "villa puerreydon"
+  },
+  {
+    "Dni": "20571946",
+    "Nombre": "Estela del valle",
+    "Apellido": "Herrera",
+    "FechaNacimiento": "1969-11-06T00:00:00",
+    "Telefono": "3813354220",
+    "Email": "example@example.com",
+    "Direccion": "200TA VIVIENDAS M G CSA 4"
+  },
+  {
+    "Dni": "44188964",
+    "Nombre": "Sergio Nicolas",
+    "Apellido": "Homet Herrera",
+    "FechaNacimiento": "2003-02-08T00:00:00",
+    "Telefono": "3813424158",
+    "Email": "sergiohomet@gmail.com",
+    "Direccion": "200ta viviendas G casa 4"
+  },
+  {
+    "Dni": "45321789",
+    "Nombre": "lUIIS",
+    "Apellido": "FOnsi",
+    "FechaNacimiento": "1994-05-10T00:00:00",
+    "Telefono": "3814678902",
+    "Email": "lucia.gomez@gmail.com",
+    "Direccion": "Mitre 123, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "40876321",
+    "Nombre": "Juan",
+    "Apellido": "Pereyra",
+    "FechaNacimiento": "1987-09-23T00:00:00",
+    "Telefono": "3814789651",
+    "Email": "juan.pereyra@hotmail.com",
+    "Direccion": "Av. Mate de Luna 2350, Yerba Buena"
+  },
+  {
+    "Dni": "41258976",
+    "Nombre": "Camila",
+    "Apellido": "Rojas",
+    "FechaNacimiento": "2001-02-14T00:00:00",
+    "Telefono": "3814897541",
+    "Email": "camila.rojas@yahoo.com",
+    "Direccion": "Catamarca 560, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "39785412",
+    "Nombre": "Federico",
+    "Apellido": "Molina",
+    "FechaNacimiento": "1979-07-30T00:00:00",
+    "Telefono": "3814958743",
+    "Email": "federico.molina@outlook.com",
+    "Direccion": "Av. Belgrano 1980, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "43587965",
+    "Nombre": "Agustín",
+    "Apellido": "Luna",
+    "FechaNacimiento": "1998-12-04T00:00:00",
+    "Telefono": "3814569874",
+    "Email": "agustin.luna@gmail.com",
+    "Direccion": "25 de Mayo 600, Yerba Buena"
+  },
+  {
+    "Dni": "40123876",
+    "Nombre": "Mariana",
+    "Apellido": "Ortiz",
+    "FechaNacimiento": "1985-03-27T00:00:00",
+    "Telefono": "3814789501",
+    "Email": "mariana.ortiz@live.com",
+    "Direccion": "Las Heras 450, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "43015678",
+    "Nombre": "Gonzalo",
+    "Apellido": "Vega",
+    "FechaNacimiento": "1992-10-08T00:00:00",
+    "Telefono": "3814678915",
+    "Email": "gonzalo.vega@gmail.com",
+    "Direccion": "Av. Aconquija 1020, Yerba Buena"
+  },
+  {
+    "Dni": "43891234",
+    "Nombre": "Valeria",
+    "Apellido": "Sosa",
+    "FechaNacimiento": "1989-06-11T00:00:00",
+    "Telefono": "3814896320",
+    "Email": "valeria.sosa@icloud.com",
+    "Direccion": "Av. Mitre 980, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "42789543",
+    "Nombre": "Tomás",
+    "Apellido": "Arias",
+    "FechaNacimiento": "1996-01-05T00:00:00",
+    "Telefono": "3814756320",
+    "Email": "tomas.arias@gmail.com",
+    "Direccion": "Santiago del Estero 730, San Miguel de Tucumán"
+  },
+  {
+    "Dni": "44569123",
+    "Nombre": "Bianca",
+    "Apellido": "Lazarte",
+    "FechaNacimiento": "2003-12-20T00:00:00",
+    "Telefono": "38144569785",
+    "Email": "lizart@gmail.com",
+    "Direccion": "mikasa"
+  }
+]

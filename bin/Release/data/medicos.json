@@ -1,0 +1,42 @@
+[
+  {
+    "Matricula": "MP12345",
+    "Nombre": "Sofía",
+    "Apellido": "López",
+    "Especialidad": "Pediatría",
+    "Telefono": "3814567890",
+    "Email": "sofia.lopez@hospitalcentral.com"
+  },
+  {
+    "Matricula": "MP67890",
+    "Nombre": "Martín",
+    "Apellido": "Fernández",
+    "Especialidad": "Cardiología",
+    "Telefono": "3814896547",
+    "Email": "martin.fernandez@cardiosalud.com"
+  },
+  {
+    "Matricula": "MP24680",
+    "Nombre": "Laura",
+    "Apellido": "Pérez",
+    "Especialidad": "Dermatología",
+    "Telefono": "3814789652",
+    "Email": "laura.perez@dermasana.com"
+  },
+  {
+    "Matricula": "MP13579",
+    "Nombre": "Carlos",
+    "Apellido": "Ramos",
+    "Especialidad": "Traumatología",
+    "Telefono": "3814678901",
+    "Email": "carlos.ramos@traumasport.com"
+  },
+  {
+    "Matricula": "MP98765",
+    "Nombre": "Valentina",
+    "Apellido": "Ruiz",
+    "Especialidad": "Clínica Médica",
+    "Telefono": "3814958741",
+    "Email": "valentina.ruiz@clinicacentral.com"
+  }
+]
